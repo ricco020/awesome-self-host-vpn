@@ -53,6 +53,7 @@ Pricing and RAM/CPU comparison for a VPN workload: [VPNSmith VPS comparator](htt
 ### WireGuard
 
 - [VPNSmith, Self-host WireGuard on Contabo step by step (Ubuntu 22.04)](https://www.vpnsmith.com/en/blog/self-host-vpn-contabo-wireguard-2026?src=github&ref=gh-awesome-self-host), complete walkthrough with firewall, DNS, and kill-switch
+- [Deploy wg-easy with SSH-only admin access](https://mobile-ssh.github.io/docs/cloud-vpn/#configure-the-two-network-layers), Docker Compose walkthrough with the admin UI bound to loopback, an SSH port forward, and client handshake verification
 - [WireGuard official quickstart](https://www.wireguard.com/quickstart/), minimal config
 - [Algo VPN](https://github.com/trailofbits/algo), automated Ansible playbook for WireGuard + IPsec
 - [pivpn](https://github.com/pivpn/pivpn), interactive installer for Raspberry Pi / Ubuntu
